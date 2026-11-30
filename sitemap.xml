@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:dk="https://danang.kim/schemas/sitemap">
 	<url>
 		<loc>https://danang.kim/</loc>
-		<lastmod>2026-11-29</lastmod>
+		<lastmod>2026-11-30</lastmod>
 		<changefreq>hourly</changefreq>
 		<priority>1.0</priority>
 	</url>
@@ -11298,20 +11298,6 @@
 		<dk:id>180089089</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/can-ho-trong-san-ho-boi-full-noi-that</loc>
-		<lastmod>2026-11-14</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179668477</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/trong-san-phong-tro-gac-lung-ban-cong-thoang-mat</loc>
-		<lastmod>2026-11-14</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180131948</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/nha-mat-tien-ho-quy-ly-cho-thue</loc>
 		<lastmod>2026-11-14</lastmod>
 		<changefreq>daily</changefreq>
@@ -12542,5 +12528,19 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180025186</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-chung-cu-nest-home-duong-chu-huy-man-son-tra-dn</loc>
+		<lastmod>2026-11-10</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179977527</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-con-dau-19-hoa-xuan-full-noi-that</loc>
+		<lastmod>2026-11-10</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180021538</dk:id>
 	</url>
 </urlset>
