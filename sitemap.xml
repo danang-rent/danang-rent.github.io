@@ -2,9 +2,506 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:dk="https://danang.kim/schemas/sitemap">
 	<url>
 		<loc>https://danang.kim/</loc>
-		<lastmod>2026-12-06</lastmod>
+		<lastmod>2026-12-07</lastmod>
 		<changefreq>hourly</changefreq>
 		<priority>1.0</priority>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-3-tang-duong-7-5m-nguyen-cu-trinh-hai-chau</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180347555</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-302m2-dat-doi-dien-crow-gia-thue-50tr-thang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179451412</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-1pn-duong-an-thuong-5-quan-ngu-hanh-son-ban-cong</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600994</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-2-phong-ngu-full-noi-that-chi-5-5-tr-thang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180098073</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-duong-nguyen-xien</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180490978</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-1pn-tach-biet-bep-thiet-ke-thoang-cho-thue-lau-dai</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600951</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-full-noi-that-canh-dh-fpt-ngu-hanh-son</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179109352</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-nguyen-can-3-tang-3pn-4wc-hoa-xuan</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180561209</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-full-noi-that-nam-khu-pho-tay-an-ninh-cho-thue-lau-dai</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600851</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-nguyen-can-duong-doan-ngoc-nhac-2-phong-ngu</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600833</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/gia-tot-studio-moi-full-noi-that-cam-le</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600754</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-kiet-nguyen-van-thoai-gan-bien-my-khe-8-5trieu</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600577</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-1-me-duong-nguyen-than-hien-hoa-hai-8-trieu-3pn-1wc-duong-10m5-sat-bien-non-nuoc</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600547</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/studio-full-noi-that-ngay-trung-tam-an-thuong</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600426</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-khu-nam-viet-a</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180491186</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-3-tang-ngo-huy-dien-ngay-eurovilla-du-noi-that</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600384</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-kho-xuong-1000m2-tai-hoa-phuoc-gia-chi-40-trieu</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600399</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-studio-full-noi-that-ban-cong-giat-rieng-khu-fpt</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>178970117</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-view-bien-le-van-thu-full-noi-that-can-ho-day-du-noi-that-thiet-ke-tien-ng</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180521304</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/hoa-binh-green-da-nang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179708212</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-cao-cap-khu-fpt</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180446422</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-1-phong-ngu-moi-keng-ngay-hoa-xuan</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180600027</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-a-la-carte</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599994</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-1-2-guong-duong-an-thuong-29-quan-ngu-hanh-son</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599913</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-2-tang-mat-tien-tran-huu-trang-14-trieu-thang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599958</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-gan-minh-mang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180491101</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-1-phong-ngu-nguyen-xien-ngu-hanh-son</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179673009</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-da-nang-plaza</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599738</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-mat-bang-le-loi-co-phong-ngu-o-lai</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180312824</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-son-tra-ocean-view-95-ngo-quyen-son-tra-da-nang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599626</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/con-1-can-tang-4-phong-ngu-rieng-ban-cong-rieng</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180581598</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/chinh-chu-cho-thue-can-ho-bau-vang-1-lien-chieu-da-nang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599514</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-2-tang-duong-duc-hien</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180573520</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-3-tang-moi-xay-duong-nguyen-huy-tu</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599340</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-mat-tien-bui-huu-nghia-sat-bien-my-khe-vi-tri-dep-gan-bien-my-khe-thuan-tien-v</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599229</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-1-phong-ngu-gan-bien-gan-vincom-plaza-da-nang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179163416</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-1pn-duong-2-thang-9-p-hoa-cuong-nam-q-hai-chau</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179125539</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-40-m2-sat-le-quang-chi</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180525447</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-toa-3-tang-7-phong-duong-an-thuong-14-my-an</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180568426</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-gan-vincom-cau-song-han-full-noi-that</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180155346</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-3-tang-mat-tien-duong-tan-phu-1</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180599090</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/pass-lai-phong-subletting-rooms</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180447239</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-phong-ngu-hanh-son-gan-phu-my-an-fpt</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180596125</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-lau-dai-306m2-12m-ngang-dat-fpt-mat-tien-nam-ky-khoi-nghia</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>175445254</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-2-tang-kiet-doi-dien-cho-son-tra-phu-hop-o-kinh-doa</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180490389</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-phong-khach-san</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180598750</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/studio-cua-so-thoang-mat-chinh</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180598651</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-view-bien-man-thai-full-noi-that-ban-cong-rong-gia-binh-dan</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180401372</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-2pn-duong-trung-luong-11-hoa-xuan-doi-dien-cong-vien</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180308626</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-3-tang-mat-tien-pham-xuan-an-hoa-xuan</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180598625</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-noi-that-cho-thue</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180490408</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-2-tang-an-thuong-sat-bien-my-khe-dau-o-to-truoc-nha</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180588395</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/phong-cho-thue-ngu-hanh-son</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180560422</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-sat-bien-man-thai-gia-binh-dan</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180579052</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/studio-full-noi-that-kdt-fpt-da-nang</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180574376</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-cc-mini-nguyen-huu-cau-35m2-1pn-gia-7-8-trieu</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179518386</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-1-phong-ngu-moi-100-hien-dai-khu-vuc-hoa-khanh-pham-nhu-xuong</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180563962</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-mat-bang-van-phong-nguyen-can-tang-1-2-3</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179851490</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-1-phong-ngu-hai-phong</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180580641</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-nha-dep-3-tang-4pn-d-10m5-khuc-hao</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180595354</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-phong-tro-gan-ben-xe-trung-tam</loc>
+		<lastmod>2026-12-07</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180231906</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-45m2-1pn-nam-hoa-xuan-6tr-thang-day-du-noi-that-ban-cong</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>179906030</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-2-phong-ngu-hoa-xuan-70m2-sach-se-thoang-mat</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180026961</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-phong-full-noi-that-phuoc-tuong-5-an-khe</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180403705</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-can-ho-cao-cap-2-phong-ngu-hoa-xuan</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180047313</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-2-phong-ngu-tai-son-tra-ocean-view</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180470041</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-goc-2-phong-ngu-view-bien-tai-son-tra-ocean-view</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180543882</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-dep-2-phong-ngu-2-phong-tam-khu-vuc-ngu-hanh-son-gan-bien-co-video</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180596707</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-1-phong-ngu-tai-son-tra-ocean-view</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180324704</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/can-ho-mat-tien-bach-khoa-full-noi-that</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180595953</dk:id>
+	</url>
+	<url>
+		<loc>https://danang.kim/id/cho-thue-phong-tro-25m2-duong-hoang-trung-thong-hoa-minh-lien-chieu</loc>
+		<lastmod>2026-12-06</lastmod>
+		<changefreq>daily</changefreq>
+		<priority>0.8</priority>
+		<dk:id>180595587</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/can-ho-penthouse-1-phong-ngu-an-thuong</loc>
@@ -182,13 +679,6 @@
 		<dk:id>179769667</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-mat-bang-le-loi-co-phong-ngu-o-lai</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180312824</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-phong-tro</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -229,13 +719,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180558599</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-cc-mini-nguyen-huu-cau-35m2-1pn-gia-7-8-trieu</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179518386</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-can-ho-1-phong-ngu-sieu-sang-tt-quan-hai-chau-gan-song-ha</loc>
@@ -292,20 +775,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180449126</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-2pn-duong-trung-luong-11-hoa-xuan-doi-dien-cong-vien</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180308626</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-2-tang-an-thuong-sat-bien-my-khe-dau-o-to-truoc-nha</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180588395</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/trong-san-can-ho-duplex-2-phong-ngu-co-ho-boi-gym</loc>
@@ -376,13 +845,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>179923696</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-phong-tro-gan-ben-xe-trung-tam</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180231906</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/can-ho-cho-thue-masteri-rivera-da-nang-gia-13-trieu-thang</loc>
@@ -460,13 +922,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180442432</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-2-phong-ngu-duong-an-nhon-8-son-tra</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180541218</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/2br-2wc-tang-cao-gan-cong-vien-ho-nghinh-gan-bien</loc>
@@ -686,13 +1141,6 @@
 		<dk:id>180582177</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-phong-tro-duong-7-5m-diep-minh-chau-hoa-xuan-da-nang</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180517844</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/ho-thue-can-ho-sun-ponte-2pn-2wc-full-noi-that-view-cau-rong-song-han</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -740,13 +1188,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180568155</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/con-1-can-tang-4-phong-ngu-rieng-ban-cong-rieng</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180581598</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/can-ho-studio-twin-cho-nguoi-di-lam-gia-dinh-expats</loc>
@@ -861,20 +1302,6 @@
 		<dk:id>180580657</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-1-phong-ngu-hai-phong</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180580641</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-view-bien-le-van-thu-full-noi-that-can-ho-day-du-noi-that-thiet-ke-tien-ng</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180521304</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-2-bedrooms-2-wc-gan-novotel-hotel</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -887,13 +1314,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180580381</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-cao-cap-khu-fpt</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180446422</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-kho-mat-tien-tran-trieu-luat</loc>
@@ -924,13 +1344,6 @@
 		<dk:id>180535824</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-toa-3-tang-7-phong-duong-an-thuong-14-my-an</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180568426</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-mat-bang-kinh-doanh</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -952,20 +1365,6 @@
 		<dk:id>180547307</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/studio-full-noi-that-kdt-fpt-da-nang</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180574376</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/pass-lai-phong-subletting-rooms</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180447239</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-2-phong-ngu-day-du-noi-that-kem-ban-cong-hoa-xuan</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -980,25 +1379,11 @@
 		<dk:id>180468546</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-2-tang-duong-duc-hien</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180573520</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-can-ho-3-phong-ngu</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180549203</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-view-bien-man-thai-full-noi-that-ban-cong-rong-gia-binh-dan</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180401372</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-nha-mat-tien-kinh-doanh-duong-le-quang-chi-hoa-xuan</loc>
@@ -1027,20 +1412,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180546444</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-1-phong-ngu-moi-100-hien-dai-khu-vuc-hoa-khanh-pham-nhu-xuong</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180563962</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-sat-bien-man-thai-gia-binh-dan</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180579052</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/chinh-chu-cho-thue-can-studio-full-noi-that-cao-cap-tang-cao</loc>
@@ -1078,13 +1449,6 @@
 		<dk:id>180578953</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-mat-bang-van-phong-nguyen-can-tang-1-2-3</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179851490</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-dat-duong-dai-an-5-ngu-hanh-son</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -1106,13 +1470,6 @@
 		<dk:id>180546282</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/phong-cho-thue-ngu-hanh-son</loc>
-		<lastmod>2026-12-06</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180560422</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-can-3pn-masteri-tang-trung-view-phao-hoa-30-trieu-thang</loc>
 		<lastmod>2026-12-06</lastmod>
 		<changefreq>daily</changefreq>
@@ -1132,13 +1489,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180257869</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-phong-full-noi-that-phuoc-tuong-5-an-khe</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180403705</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/moi-100-1-phong-ngu-ban-cong-rong-ho-boi-nam-viet-a</loc>
@@ -1190,32 +1540,11 @@
 		<dk:id>180576295</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/can-ho-studio-full-noi-that-ban-cong-giat-rieng-khu-fpt</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>178970117</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-full-noi-that-canh-dh-fpt-ngu-hanh-son</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179109352</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-1pn-sun-cosmo-residence-view-song-han-e803</loc>
 		<lastmod>2026-12-05</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180575871</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-1-phong-ngu-nguyen-xien-ngu-hanh-son</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179673009</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/hoa-binh-green-da-nang</loc>
@@ -1736,13 +2065,6 @@
 		<dk:id>180561471</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-nguyen-can-3-tang-3pn-4wc-hoa-xuan</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180561209</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-cho-thue-can-ho-2pn-ful-noi-that</loc>
 		<lastmod>2026-12-05</lastmod>
 		<changefreq>daily</changefreq>
@@ -1757,25 +2079,11 @@
 		<dk:id>180560871</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-40-m2-sat-le-quang-chi</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180525447</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-cap-dat-an-thuong-gan-chung-cu-muong-thanh-162m2-ngang-9m</loc>
 		<lastmod>2026-12-05</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>179852536</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-2-tang-kiet-doi-dien-cho-son-tra-phu-hop-o-kinh-doa</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180490389</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/masteri-rivera-trong-can-3pn-tang-8-full-noi-that-cao-cap</loc>
@@ -1897,13 +2205,6 @@
 		<dk:id>180559369</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/nha-pho-2pn-dtsd-120m2-mat-tien-le-loi-full-noi-that-moi-dep</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180267245</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-cho-thue-masteri-rivera-da-nang</loc>
 		<lastmod>2026-12-05</lastmod>
 		<changefreq>daily</changefreq>
@@ -1960,13 +2261,6 @@
 		<dk:id>180516760</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/can-ho-noi-that-cho-thue</loc>
-		<lastmod>2026-12-05</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180490408</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/ttc-plaza-da-nang-ban-giao-ngay-cho-thue-ngay</loc>
 		<lastmod>2026-12-05</lastmod>
 		<changefreq>daily</changefreq>
@@ -2014,13 +2308,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180557533</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-mini-moi-100-ngay-cau-tran-thi-ly</loc>
-		<lastmod>2026-12-04</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180261487</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/phong-tro-trung-tam-thanh-pho-356-89-hoang-dieu</loc>
@@ -2280,13 +2567,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180357155</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-1pn-duong-2-thang-9-p-hoa-cuong-nam-q-hai-chau</loc>
-		<lastmod>2026-12-04</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179125539</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-mb-2-mat-tien-duong-ham-tu-truc-kd-buon-ban-doi-dien-dai-hoc-kinh-te-ngu-hanh-son</loc>
@@ -2800,13 +3080,6 @@
 		<dk:id>180537491</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-gan-minh-mang</loc>
-		<lastmod>2026-12-04</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180491101</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-nha-moi-xay-2pn-mat-tien-nguyen-quang-lam-hoa-xuan-da-nan</loc>
 		<lastmod>2026-12-04</lastmod>
 		<changefreq>daily</changefreq>
@@ -2870,13 +3143,6 @@
 		<dk:id>180507005</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-khu-nam-viet-a</loc>
-		<lastmod>2026-12-04</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180491186</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/mt-hoang-dieu-6pn-27-trieu</loc>
 		<lastmod>2026-12-04</lastmod>
 		<changefreq>daily</changefreq>
@@ -2938,20 +3204,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>178949810</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-duong-nguyen-xien</loc>
-		<lastmod>2026-12-04</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180490978</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-gan-bv-600-giuong</loc>
-		<lastmod>2026-12-04</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180536526</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/toa-can-ho-1-phong-ngu-moi-co-ho-boi-va-sauna</loc>
@@ -3766,13 +4018,6 @@
 		<dk:id>180102291</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-2-phong-ngu-hoa-xuan-70m2-sach-se-thoang-mat</loc>
-		<lastmod>2026-12-03</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180026961</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-moi-full-noi-that-phung-hung-thanh-khe</loc>
 		<lastmod>2026-12-03</lastmod>
 		<changefreq>daily</changefreq>
@@ -3799,13 +4044,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180513789</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-cao-cap-2-phong-ngu-hoa-xuan</loc>
-		<lastmod>2026-12-03</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180047313</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-nha-nguyen-can-4pn-thanh-luong-11-hoa-xuan-15tr-thang</loc>
@@ -5453,13 +5691,6 @@
 		<dk:id>178882053</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-lau-dai-306m2-12m-ngang-dat-fpt-mat-tien-nam-ky-khoi-nghia</loc>
-		<lastmod>2026-12-01</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>175445254</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-cho-thue-can-ho-1-phong-ngu-gan-toa-can-ho-fpt-plaza-3-view-thoan</loc>
 		<lastmod>2026-12-01</lastmod>
 		<changefreq>daily</changefreq>
@@ -6872,13 +7103,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180434134</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-nguyen-can-mat-tien-duong-an-nhon-8-son-tra</loc>
-		<lastmod>2026-11-29</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180397367</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-nha-2-tang-kiet-tran-cao-van-du-noi-that</loc>
@@ -8505,13 +8729,6 @@
 		<dk:id>180380846</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/can-ho-45m2-1pn-nam-hoa-xuan-6tr-thang-day-du-noi-that-ban-cong</loc>
-		<lastmod>2026-11-26</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179906030</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-1-phong-ngu-moi-hien-dai-ho-boi-phong-gym-xong-hoi</loc>
 		<lastmod>2026-11-26</lastmod>
 		<changefreq>daily</changefreq>
@@ -9653,13 +9870,6 @@
 		<dk:id>180347584</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-3-tang-duong-7-5m-nguyen-cu-trinh-hai-chau</loc>
-		<lastmod>2026-11-25</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180347555</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/nha-2-pn-san-vuon-full-noi-that-anh-sang-tu-nhien</loc>
 		<lastmod>2026-11-25</lastmod>
 		<changefreq>daily</changefreq>
@@ -10169,13 +10379,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180333967</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-1pn-full-noi-that-cao-cap-cam-le</loc>
-		<lastmod>2026-11-24</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179957659</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-mat-tien-ton-dan</loc>
@@ -10962,13 +11165,6 @@
 		<dk:id>179650562</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/cho-thue-nha-3-tang-diep-minh-chau-hoa-xuan</loc>
-		<lastmod>2026-11-23</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180281867</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/can-ho-duplex-gan-dai-hoc-duy-tan-4-8-trieu-thang</loc>
 		<lastmod>2026-11-23</lastmod>
 		<changefreq>daily</changefreq>
@@ -11326,53 +11522,11 @@
 		<dk:id>179405578</dk:id>
 	</url>
 	<url>
-		<loc>https://danang.kim/id/nha-3-tang-mat-tien-yen-the-bac-son</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180283536</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/3tang-mat-tien-kd-dang-dung</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>178706634</dk:id>
-	</url>
-	<url>
 		<loc>https://danang.kim/id/cho-thue-nha-nguyen-can-my-da-tay-6-3pn-gia-20tr-thang</loc>
 		<lastmod>2026-11-22</lastmod>
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180282933</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-homestay-ho-boi-3-tang-kiet-172-tran-cao-van-thanh-khe</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180282744</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-mat-bang-an-thuong-90m2-28tr-thang</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180282252</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-hoa-binh-green-da-nang-golden-bay-can-ho-cao-cap</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179282215</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-hoa-binh-green-da-nang-golden-bay</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179293759</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/cho-thue-can-ho-cao-cap-gan-bien</loc>
@@ -11387,20 +11541,6 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180134912</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-dat-vo-nguyen-giap-doi-dien-crow-320m2-50tr-thang</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>179612861</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/1-2-bedroom-in-my-an-near-my-khe-beach-have-pool</loc>
-		<lastmod>2026-11-22</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180281115</dk:id>
 	</url>
 	<url>
 		<loc>https://danang.kim/id/thue-nha-kiet-le-duan-lam-viec-truc-tiep-gia-tot</loc>
@@ -12647,152 +12787,5 @@
 		<changefreq>daily</changefreq>
 		<priority>0.8</priority>
 		<dk:id>180086501</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-2pn-gia-8-5tr-gan-cho-con-thanh-khe</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180086399</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-duong-loan-hoa-xuan-gia-5-trieu</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180086397</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-studio-full-noi-that-hoa-xuan-da-nang</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180086394</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-studio-25m-tai-da-nang</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180086393</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-hoang-ngan-cam-le-tu-4-5tr</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180086377</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-toa-can-ho-full-noi-that-tai-lien-chieu</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180086376</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-full-noi-that-phung-chi-kien-thanh-khe</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085862</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-full-noi-that-phung-chi-kien-thanh-khe-da-nang-4-3-trieu</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085860</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-full-noi-that-may-giat-rieng-mai-chi-tho-hoa-xuan-4-6tr</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085840</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-full-noi-that-may-giat-rieng-gan-cau-song-han</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085830</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-phong-tro-gan-kcn-hoa-cam-da-nang</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085826</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-hoang-ngan-cam-le-da-nang-tu-4-5tr</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085816</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-kbt-ecocharm-lien-chieu-full-noi-that</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085814</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-studio-full-noi-that-co-gieng-troi-may-giat-rieng-hoa-xuan</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085800</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-full-noi-that-phung-chi-kien-thanh-khe-da-nang</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085736</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-full-noi-that-gan-lotte-mart-da-nang</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085733</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/can-ho-full-noi-that-ban-cong-may-giat-rieng-trung-luong-2-hoa-xua</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085721</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-full-noi-that-hoang-ngan-hoa-xuan-5-trieu</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085706</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-full-noi-that-son-tra-da-nang</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085701</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-1pn-dang-xuan-thieu-ngu-hanh-son-full-noi-that</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085697</dk:id>
-	</url>
-	<url>
-		<loc>https://danang.kim/id/cho-thue-can-ho-m1989-apartment-hoa-xuan-full-noi-that</loc>
-		<lastmod>2026-11-12</lastmod>
-		<changefreq>daily</changefreq>
-		<priority>0.8</priority>
-		<dk:id>180085695</dk:id>
 	</url>
 </urlset>
