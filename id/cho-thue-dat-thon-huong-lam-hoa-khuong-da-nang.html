@@ -355,7 +355,7 @@ Prices are expressed in Vietnamese dong (VND).
     window.gtag = () => null
     window.PAGE = {MAIN: 0, EDIT: 1, SHARED: 2, SINGLE: 3}
 
-    const VER_WASM = '1796999838768'
+    const VER_WASM = '1797060633506'
     const URL_WASM = `/danang.kim.wasm?v=${VER_WASM}`
 
     window.wasm_ready = caches.open('danang.kim.wasm')
@@ -500,13 +500,14 @@ Prices are expressed in Vietnamese dong (VND).
             var latitude = raw_ads[i + 3]
             var m2 = raw_ads[i + 8]
             var publish = raw_ads[i + 9] 
+            var rooms = raw_ads[i + 10] 
             var key = longitude + '-' + latitude
             var dup_set = dup_map.get(key) || new Set()
             dup_set.add(id)
             dup_map.set(key, dup_set)
             if (price < limit$.min) limit$.min = price
             if (price > limit$.max) limit$.max = price
-            ads[i / ad_size] = { id, price, longitude, latitude, m2, publish }
+            ads[i / ad_size] = { id, price, longitude, latitude, m2, publish, rooms }
         }
         dup_map.forEach((dup_set, key) =>
             dup_set.size == 1 &&
@@ -802,7 +803,8 @@ Prices are expressed in Vietnamese dong (VND).
         }
         #card {
             position: fixed;
-            bottom: 0;/*card SSR*/
+            bottom: 0;
+            transform: translate3d(0, 20vh, 0);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -1363,6 +1365,8 @@ Prices are expressed in Vietnamese dong (VND).
                 <div class="card-metric">VND</div>
             </div>
             <div class="card-info-row">
+                <div id="rooms"></div>
+                <div class="card-metric rooms">rooms</div>
                 <div id="m2">400</div>
                 <div class="card-metric">m<sup>2</sup></div>
             </div>
@@ -1396,6 +1400,8 @@ Prices are expressed in Vietnamese dong (VND).
 </div>
 <div id="toast" hidden></div>
 <script>
+const $rooms = document.getElementById('rooms')
+const $rooms_card_metric = $track.querySelector('.card-metric.rooms')
 const $min_label = min.firstElementChild
 const $max_label = max.firstElementChild
 const $close = document.getElementById('close')
@@ -1797,6 +1803,7 @@ var card_prev_prev_y = 0
 var card_end_t = null
 var card_end_x = 0
 var card_end_y = 0
+var card_pos_y = 0
 var x_photo_min = null
 var x_photo_max = null
 var cur_x
@@ -1844,10 +1851,10 @@ $card.ontouchmove = e => {
     card_prev_x = e.changedTouches[0].screenX
     card_prev_prev_y = card_prev_y
     card_prev_y = e.changedTouches[0].screenY
-    console.log(
-        card_prev_y,
-        card_prev_prev_y
-    )
+    //console.log(
+    //    card_prev_y,
+    //    card_prev_prev_y
+    //)
     
     var dx = card_prev_x - card_start_x
     var dy = card_prev_y - card_start_y
@@ -1866,21 +1873,18 @@ $card.ontouchmove = e => {
     } else {
         $photos_container.setAttribute('hidden', '')
         var last_move_direction = dy > 0 ? 'down' : 'up'
-        console.log(last_move_direction)
+        //console.log(last_move_direction)
         
         if (card_going_close == undefined) {
             card_going_close = card_start_small &&
                 last_move_direction == 'down'
-            console.log('card_going_close', card_going_close)
+            //console.log('card_going_close', card_going_close)
         }
         if (dy == 0) return
 
-        var h = +$card.style.height.replace('px', '') || y_card_min
-        var bottom = +$card.style.bottom.replace('px', '') || 0
-
         if (card_going_close) {
-            var y = Math.max(0, Math.min(y_card_min, dy))
-            $card.style.bottom = `-${y}px`
+            card_pos_y = Math.max(0, Math.min(y_card_min, dy))
+            $card.style.transform = `translate3d(0,${card_pos_y}px,0)`
         } else {
             var y = Math.max(y_card_min, Math.min(y_card_max, card_height - dy))
             $card.style.height = `${y}px`
@@ -1919,22 +1923,23 @@ $card.ontouchend = e => {
     var dT = null // future rest time for animation
     var vY = Math.max(0.4, 1.5 * Math.abs(dy / dt))
     var h = +$card.style.height.replace('px', '') || y_card_min
-    var b = +$card.style.bottom.replace('px', '') || 0
     var last_move_direction = card_end_y > card_prev_prev_y
         ? 'down'
         : 'up'
 
     if (card_going_close) {
         if (last_move_direction == 'down') {
-            dY = y_card_min - b
+            dY = y_card_min - card_pos_y
             dT = Math.abs(dY / vY)
-            $card.style.transition = `bottom ${(dT/1000).toFixed(2)}s linear`
-            $card.style.bottom = `-${y_card_min}px`
+            $card.style.transition = `transform ${(dT/1000).toFixed(2)}s linear`
+            $card.style.transform = `translate3d(0,${y_card_min}px,0)`
+            card_pos_y = y_card_min
         } else {
-            dY = 0 - b
+            dY = 0 - card_pos_y
             dT = Math.abs(dY / vY)
-            $card.style.transition = `bottom ${(dT/1000).toFixed(2)}s linear`
-            $card.style.bottom = 0
+            $card.style.transition = `transform ${(dT/1000).toFixed(2)}s linear`
+            $card.style.transform = `translate3d(0,0,0)`
+            card_pos_y = 0
         }
     } else {
         if (last_move_direction == 'down') {
@@ -3293,7 +3298,8 @@ apply_filter = throttle(apply_filter, 90)
                 const ad = ads.find(ad => ad.id == id)
                 $card.removeAttribute('hidden')
                 window.card_was_open = true
-                $card.style.bottom = 0
+                $card.style.transform = `translate3d(0,0,0)`
+                card_pos_y = 0
                 if (y_card_min) $card.style.height = y_card_min + 'px'
                 $card_info.removeAttribute('hidden')
                 const likes = new Set((localStorage.getItem('likes') || '').split(',').filter(_ => !!_).map(_ => Number(_)))
@@ -3343,6 +3349,14 @@ apply_filter = throttle(apply_filter, 90)
                 $price.textContent = price_string_space
                 $m2.textContent = ad.m2
                 $publish.textContent = `${ago(ad.publish)}`
+                if (ad.rooms) {
+                    $rooms.textContent = ad.rooms
+                    $rooms.hidden = false
+                    $rooms_card_metric.hidden = false
+                } else {
+                    $rooms.hidden = true
+                    $rooms_card_metric.hidden = true                    
+                }
                 $contact.onclick = () => gtag('event', 'ad_click', {ad_id: id, ad_url: url, price, page: current_page})
                 $contact.href = url
                 
