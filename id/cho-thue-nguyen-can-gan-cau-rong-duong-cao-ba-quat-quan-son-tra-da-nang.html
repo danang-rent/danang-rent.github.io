@@ -367,7 +367,7 @@ Prices are expressed in Vietnamese dong (VND).
     window.gtag = () => null
     window.PAGE = {MAIN: 0, EDIT: 1, SHARED: 2, SINGLE: 3}
 
-    const VER_WASM = '1796947523452'
+    const VER_WASM = '1796999838768'
     const URL_WASM = `/danang.kim.wasm?v=${VER_WASM}`
 
     window.wasm_ready = caches.open('danang.kim.wasm')
@@ -475,7 +475,7 @@ Prices are expressed in Vietnamese dong (VND).
     window.likes_search_params = search_params.has('likes') ? search_params.get('likes').split(',').map(Number).filter(Boolean) : []
 
     window.wasm_ready.then(() => {
-        const KEY = 'c1526978b05578f9248999697a1901adb68b56a6e83cf26de369e8d8ce90bf67'// contact spirin.vladimir@gmail.com
+        const KEY = '052ac3486f293e3c9bf63de60f6d079baa71d76aacf5507875e98222129a1a8e'// contact spirin.vladimir@gmail.com
         const auth = init(
             BigInt(Date.now()),
             location.href,
