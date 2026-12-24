@@ -355,7 +355,7 @@ Prices are expressed in Vietnamese dong (VND).
     window.gtag = () => null
     window.PAGE = {MAIN: 0, EDIT: 1, SHARED: 2, SINGLE: 3}
 
-    const VER_WASM = '1798065964565'
+    const VER_WASM = '1798081600025'
     const URL_WASM = `/danang.kim.wasm?v=${VER_WASM}`
 
     window.wasm_ready = caches.open('danang.kim.wasm')
@@ -463,7 +463,7 @@ Prices are expressed in Vietnamese dong (VND).
     window.likes_search_params = search_params.has('likes') ? search_params.get('likes').split(',').map(Number).filter(Boolean) : []
 
     window.wasm_ready.then(() => {
-        const KEY = '7882f6c4746eacfdda3dcb9b22b0d6e1acb8b0a897166847b34bd6601020d2cf'// contact spirin.vladimir@gmail.com
+        const KEY = 'edc98af271bbb431d1ab3e1111c89f711af3758908c21756d5b9c43ef6e88bcb'// contact spirin.vladimir@gmail.com
         const auth = init(
             BigInt(Date.now()),
             location.href,
@@ -640,7 +640,7 @@ Prices are expressed in Vietnamese dong (VND).
             "@type":"Offer",
             "name":"Cho thuê căn hộ 2pn-2wc đường An mỹ 7, quận sơn trà, gần cầu rồng",
             "url":"https://danang.kim/id/cho-thue-can-ho-2pn-2wc-duong-an-my-7-quan-son-tra-gan-cau-rong",
-			"price":"12700000",
+			"price":"12000000",
 			"priceCurrency":"VND"
         }
     </script>
@@ -1364,7 +1364,7 @@ Prices are expressed in Vietnamese dong (VND).
         </div>
         <div id="card_info">
             <div class="card-info-row">
-                <div id="price">12 700 000</div>
+                <div id="price">12 000 000</div>
                 <div class="card-metric">VND</div>
             </div>
             <div class="card-info-row">
